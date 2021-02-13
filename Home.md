@@ -1,0 +1,1 @@
+![Fullstack](https://www.google.com/search?q=web&sxsrf=ALeKk008D8l8ZBpUy6C4M-wYW5RmM6LFwA:1613193292437&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjE05ipjebuAhXDs1kKHaJOD6UQ_AUoAXoECAYQAw&biw=1637&bih=797#imgrc=D-PReKpTnCzp5M)Welcome to the TeamLineUp wiki!
